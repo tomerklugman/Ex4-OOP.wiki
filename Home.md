@@ -4,6 +4,8 @@
 
 ![](https://media.giphy.com/media/GV1E2wyJJHvOhQwFqc/giphy.gif)
 
+![](https://media.giphy.com/media/ylIJqTfGE93dWACx1L/giphy.gif)
+
 ## cases result:
 case 0: grade:125 moves:1721
 
