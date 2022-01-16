@@ -1,7 +1,7 @@
 # pokemon game results and game example
 wait for gif to load:
 
-![](https://i.imgur.com/NB8co8J.mp4)
+![](https://media.giphy.com/media/0f10VLcFYj9MR51eYp/giphy.gif)
 
 ## cases result:
 case 0: grade:125 moves:1721
